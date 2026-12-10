@@ -4,7 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a17cb052-5fec-4176-8f14-55dee5a39d32" name="Changes" comment="bpvtybn" />
+    <list default="true" id="a17cb052-5fec-4176-8f14-55dee5a39d32" name="Changes" comment="добавить">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/00_Obshchee_Zadanie_i_Kriterii.md" beforeDir="false" afterPath="$PROJECT_DIR$/00_Obshchee_Zadanie_i_Kriterii.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/01_Moduli_1_3_Administrirovanie_BD.md" beforeDir="false" afterPath="$PROJECT_DIR$/01_Moduli_1_3_Administrirovanie_BD.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/02_Modul_4_Proektirovanie_BD.md" beforeDir="false" afterPath="$PROJECT_DIR$/02_Modul_4_Proektirovanie_BD.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/03_Modul_5_Protsedury_i_Triggery.md" beforeDir="false" afterPath="$PROJECT_DIR$/03_Modul_5_Protsedury_i_Triggery.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/04_Modul_6_Analiticheskie_Zaprosy.md" beforeDir="false" afterPath="$PROJECT_DIR$/04_Modul_6_Analiticheskie_Zaprosy.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/05_Modul_7_Analiz_Zakazov_SpringBoot.md" beforeDir="false" afterPath="$PROJECT_DIR$/05_Modul_7_Analiz_Zakazov_SpringBoot.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/06_Modul_8_Rukovodstvo_Polzovatelya.md" beforeDir="false" afterPath="$PROJECT_DIR$/06_Modul_8_Rukovodstvo_Polzovatelya.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/07_Moduli_9_11_Variativnaya_Chast_JUnit.md" beforeDir="false" afterPath="$PROJECT_DIR$/07_Moduli_9_11_Variativnaya_Chast_JUnit.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/08_Zachetnoe_Zadanie.md" beforeDir="false" afterPath="$PROJECT_DIR$/08_Zachetnoe_Zadanie.md" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,29 +31,35 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/RuslanRinatovich/DEMO2027_GUIDE.git",
-    "accountId": "aaecf0c1-0077-41cc-80f2-4b50771ba08c"
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "RuslanRinatovich"
   }
 }]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/RuslanRinatovich/DEMO2027_GUIDE.git&quot;,
+    &quot;accountId&quot;: &quot;aaecf0c1-0077-41cc-80f2-4b50771ba08c&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="3NGpOCprFg4ymET3vTdcUcmSIPO" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "git-widget-placeholder": "master",
-    "last_opened_file_path": "D:/DEMO2027_GUIDE/templates",
-    "settings.editor.selected.configurable": "editor.preferences.fonts.default"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/DEMO2027_GUIDE/templates&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\DEMO2027_GUIDE\templates" />
@@ -76,11 +93,20 @@
       <option name="project" value="LOCAL" />
       <updated>1796902408242</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="добавить">
+      <option name="closed" value="true" />
+      <created>1796902611358</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796902611358</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="bpvtybn" />
-    <option name="LAST_COMMIT_MESSAGE" value="bpvtybn" />
+    <MESSAGE value="добавить" />
+    <option name="LAST_COMMIT_MESSAGE" value="добавить" />
   </component>
 </project>

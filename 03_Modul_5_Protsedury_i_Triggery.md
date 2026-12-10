@@ -1,4 +1,4 @@
-[← Модуль 4. Проектирование и реализация БД (02_Modul_4_Proektirovanie_BD.md)](./02_Modul_4_Proektirovanie_BD.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 6. Аналитические SQL-запросы →](./04_Modul_6_Analiticheskie_Zaprosy.md)
+[← Модуль 4. Проектирование и реализация БД (02_Modul_4_Proektirovanie_BD.md)](./02_Modul_4_Proektirovanie_BD.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 6. Аналитические SQL-запросы →](04_Modul_6_Analiticheskie_Zaprosy.md)
 
 ---
 
@@ -446,4 +446,4 @@ WHERE order_number = '6';
 
 ---
 
-[← Модуль 4. Проектирование и реализация БД (02_Modul_4_Proektirovanie_BD.md)](./02_Modul_4_Proektirovanie_BD.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 6. Аналитические SQL-запросы →](./06_Modul_6_Analiticheskie_Zaprosy.md)
+[← Модуль 4. Проектирование и реализация БД (02_Modul_4_Proektirovanie_BD.md)](./02_Modul_4_Proektirovanie_BD.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 6. Аналитические SQL-запросы →](06_Modul_6_Analiticheskie_Zaprosy.md)

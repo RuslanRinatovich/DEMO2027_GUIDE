@@ -1,4 +1,4 @@
-[← Модуль 5. Создание процедуры и триггера (03_Modul_5_Protsedury_i_Triggery.md)](./04_Modul_5_Protsedury_i_Triggery.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 7. Разработка модулей ПО →](./05_Modul_7_Analiz_Zakazov_SpringBoot.md)
+[← Модуль 5. Создание процедуры и триггера (03_Modul_5_Protsedury_i_Triggery.md)](04_Modul_5_Protsedury_i_Triggery.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 7. Разработка модулей ПО →](05_Modul_7_Analiz_Zakazov_SpringBoot.md)
 
 ---
 
@@ -273,4 +273,4 @@ COMMIT;
 
 ---
 
-[← Модуль 5. Создание процедуры и триггера (04_Modul_5_Protsedury_i_Triggery.md)](./04_Modul_5_Protsedury_i_Triggery.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 7. Разработка модулей ПО →](./07_Modul_7_Analiz_Zakazov_SpringBoot.md)
+[← Модуль 5. Создание процедуры и триггера (03_Modul_5_Protsedury_i_Triggery.md)](04_Modul_5_Protsedury_i_Triggery.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 7. Разработка модулей ПО →](05_Modul_7_Analiz_Zakazov_SpringBoot.md)

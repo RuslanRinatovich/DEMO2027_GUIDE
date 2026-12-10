@@ -1,4 +1,4 @@
-[← Вернуться на главную (README.md)](./README.md) | [Перейти к Модулям 1–3. Администрирование и защита БД →](./01_Moduli_1_3_Administrirovanie_BD.md)
+[← Вернуться на главную (README.md)](README.md) | [Перейти к Модулям 1–3. Администрирование и защита БД →](01_Moduli_1_3_Administrirovanie_BD.md)
 
 ---
 
@@ -379,4 +379,4 @@
 
 ---
 
-[← Вернуться на главную (README.md)](./README.md) | [Перейти к Модулям 1–3. Администрирование и защита БД →](./01_Moduli_1_3_Administrirovanie_BD.md)
+[← Вернуться на главную (README.md)](./README.md) | [Перейти к Модулям 1–3. Администрирование и защита БД →](01_Moduli_1_3_Administrirovanie_BD.md)

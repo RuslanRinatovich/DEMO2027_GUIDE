@@ -1,4 +1,4 @@
-[← Модуль 8: Разработка руководства пользователя](./06_Modul_8_Rukovodstvo_Polzovatelya.md) | [🏠 Главная страница](./README.md) | [Общее задание и критерии →](./00_Obshchee_Zadanie_i_Kriterii.md)
+[← Модуль 8: Разработка руководства пользователя](06_Modul_8_Rukovodstvo_Polzovatelya.md) | [🏠 Главная страница](README.md) | [Общее задание и критерии →](00_Obshchee_Zadanie_i_Kriterii.md)
 
 ---
 
@@ -141,6 +141,7 @@ public class DataSanitizerUtil {
 
 ![sm04.png](images/m8/sm04.png)
 ![sm05.png](images/m8/sm05.png)
+
 3. В окне **Create Test**:
    * **Testing library:** выберите **`JUnit5`**;
    * **Class name:** `DataSanitizerUtilTest`;
@@ -313,4 +314,4 @@ class DataSanitizerUtilTest {
 
 ---
 
-[← Модуль 8: Разработка руководства пользователя](./08_Modul_8_Rukovodstvo_Polzovatelya.md) | [🏠 Главная страница](./README.md) | [Общее задание и критерии →](./00_Obshchee_Zadanie_i_Kriterii.md)
+[← Модуль 8: Разработка руководства пользователя](06_Modul_8_Rukovodstvo_Polzovatelya.md) | [🏠 Главная страница](README.md) | [Общее задание и критерии →](00_Obshchee_Zadanie_i_Kriterii.md)

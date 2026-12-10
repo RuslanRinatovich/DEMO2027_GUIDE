@@ -1,4 +1,4 @@
-[← Модуль 6. Написание запросов к БД (04_Modul_6_Analiticheskie_Zaprosy.md)](./06_Modul_6_Analiticheskie_Zaprosy.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 8. Разработка руководства пользователя →](./06_Modul_8_Rukovodstvo_Polzovatelya.md)
+[← Модуль 6. Написание запросов к БД (04_Modul_6_Analiticheskie_Zaprosy.md)](06_Modul_6_Analiticheskie_Zaprosy.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 8. Разработка руководства пользователя →](06_Modul_8_Rukovodstvo_Polzovatelya.md)
 
 ---
 
@@ -878,4 +878,4 @@ public class OrderApplication {
 
 ---
 
-[← Модуль 6. Написание запросов к БД (06_Modul_6_Analiticheskie_Zaprosy.md)](./06_Modul_6_Analiticheskie_Zaprosy.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 8. Разработка руководства пользователя →](./08_Modul_8_Rukovodstvo_Polzovatelya.md)
+[← Модуль 6. Написание запросов к БД (04_Modul_6_Analiticheskie_Zaprosy.md)](06_Modul_6_Analiticheskie_Zaprosy.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 8. Разработка руководства пользователя →](06_Modul_8_Rukovodstvo_Polzovatelya.md)

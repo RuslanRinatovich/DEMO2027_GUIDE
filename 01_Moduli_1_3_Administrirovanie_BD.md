@@ -1,4 +1,4 @@
-[← Общее задание и критерии (00_Obshchee_Zadanie_i_Kriterii.md)](./00_Obshchee_Zadanie_i_Kriterii.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 4. Проектирование БД →](./02_Modul_4_Proektirovanie_BD.md)
+[← Общее задание и критерии (00_Obshchee_Zadanie_i_Kriterii.md)](00_Obshchee_Zadanie_i_Kriterii.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 4. Проектирование БД →](02_Modul_4_Proektirovanie_BD.md)
 
 ---
 
@@ -138,8 +138,7 @@
 - [Установка Windows 10 LTSC 2021 на VirtualBox](https://vk.com/wall-230229655_2)
 - [Все материалы по заданию (ВКонтакте)](https://vk.com/wall-230229655_9)
 - [Рабочие скрипты (`СКРИПТЫ.rar`)](./resources/СКРИПТЫ.rar)
-- [Ресурсы для выполнения 2–4 модулей (`Resources_090207-1-2025.zip`)](./resources/Resources_090207-1-2025.zip)
 
 ---
 
-[← Общее задание и критерии (00_Obshchee_Zadanie_i_Kriterii.md)](./00_Obshchee_Zadanie_i_Kriterii.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 4. Проектирование БД →](./02_Modul_4_Proektirovanie_BD.md)
+[← Общее задание и критерии (00_Obshchee_Zadanie_i_Kriterii.md)](00_Obshchee_Zadanie_i_Kriterii.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 4. Проектирование БД →](02_Modul_4_Proektirovanie_BD.md)

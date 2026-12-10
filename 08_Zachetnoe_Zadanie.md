@@ -1,4 +1,4 @@
-[← Модули 9–11: Вариативная часть и JUnit](./07_Moduli_9_11_Variativnaya_Chast_JUnit.md) | [🏠 Главная страница](./README.md) | [Общее задание и критерии →](./00_Obshchee_Zadanie_i_Kriterii.md)
+[← Модули 9–11: Вариативная часть и JUnit](07_Moduli_9_11_Variativnaya_Chast_JUnit.md) | [🏠 Главная страница](README.md) | [Общее задание и критерии →](00_Obshchee_Zadanie_i_Kriterii.md)
 
 ---
 
@@ -100,4 +100,4 @@
 
 ---
 
-[← Модули 9–11: Вариативная часть и JUnit](./07_Moduli_9_11_Variativnaya_Chast_JUnit.md) | [🏠 Главная страница](./README.md) | [Общее задание и критерии →](./00_Obshchee_Zadanie_i_Kriterii.md)
+[← Модули 9–11: Вариативная часть и JUnit](07_Moduli_9_11_Variativnaya_Chast_JUnit.md) | [🏠 Главная страница](README.md) | [Общее задание и критерии →](00_Obshchee_Zadanie_i_Kriterii.md)

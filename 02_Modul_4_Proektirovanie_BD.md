@@ -1,4 +1,4 @@
-[← Модули 1–3. Администрирование и защита БД (01_Moduli_1_3_Administrirovanie_BD.md)](./01_Moduli_1_3_Administrirovanie_BD.md) | [На главную (README.md)](./README.md) | [Перейти к Модулю 5. Хранимые функции →](./03_Modul_5_Protsedury_i_Triggery.md)
+[← Модули 1–3. Администрирование и защита БД (01_Moduli_1_3_Administrirovanie_BD.md)](01_Moduli_1_3_Administrirovanie_BD.md) | [На главную (README.md)](README.md) | [Перейти к Модулю 5. Хранимые функции →](03_Modul_5_Protsedury_i_Triggery.md)
 
 ---
 

@@ -1,4 +1,4 @@
-[← Модуль 7: Разработка модуля анализа заказов](./05_Modul_7_Analiz_Zakazov_SpringBoot.md) | [🏠 Главная страница](./README.md) | [Модули 9–11: Вариативная часть и JUnit →](./07_Moduli_9_11_Variativnaya_Chast_JUnit.md)
+[← Модуль 7: Разработка модуля анализа заказов](05_Modul_7_Analiz_Zakazov_SpringBoot.md) | [🏠 Главная страница](README.md) | [Модули 9–11: Вариативная часть и JUnit →](07_Moduli_9_11_Variativnaya_Chast_JUnit.md)
 
 ---
 
@@ -258,4 +258,4 @@
 
 ---
 
-[← Модуль 7: Разработка модуля анализа заказов](./07_Modul_7_Analiz_Zakazov_SpringBoot.md) | [🏠 Главная страница](./README.md) | [Модули 9–11: Вариативная часть и JUnit →](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md)
+[← Модуль 7: Разработка модуля анализа заказов](./07_Modul_7_Analiz_Zakazov_SpringBoot.md) | [🏠 Главная страница](./README.md) | [Модули 9–11: Вариативная часть и JUnit →](./07_Moduli_9_11_Variativnaya_Chast_JUnit.md)
