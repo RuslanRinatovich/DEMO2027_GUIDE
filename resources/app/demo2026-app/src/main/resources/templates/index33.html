@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказы</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        table { border-collapse: collapse; width: 100%; }
+        th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+        th { background: #999; color: white; }
+        .panel { background: #eee; padding: 15px; margin-bottom: 20px; }
+        button { background: #666; color: white; border: none; padding: 5px 10px; cursor: pointer; }
+        .stats { background: #eee; padding: 10px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<h2>Работа с заказами</h2>
+
+<!-- Сортировка -->
+<div class="panel">
+    <form method="get" action="/">
+        <input type="hidden" name="customer" th:value="${selectedCustomer}">
+        <input type="hidden" name="search" th:value="${searchText}">
+        <strong>Сортировать по:</strong><br>
+        <input type="radio" name="sortField" value="customer_name" onchange="this.form.submit()"
+               th:checked="${sortField == 'customer_name'}"> Заказчик
+        <input type="radio" name="sortField" value="city" onchange="this.form.submit()"
+               th:checked="${sortField == 'city'}"> Город
+        <input type="radio" name="sortField" value="order_sum" onchange="this.form.submit()"
+               th:checked="${sortField == 'order_sum'}"> Сумма<br>
+        <input type="radio" name="sortDir" value="asc" onchange="this.form.submit()"
+               th:checked="${sortDir == 'asc'}"> По возрастанию
+        <input type="radio" name="sortDir" value="desc" onchange="this.form.submit()"
+               th:checked="${sortDir == 'desc'}"> По убыванию
+    </form>
+</div>
+
+<!-- Фильтры -->
+<div class="panel">
+    <form method="post" action="/filter" style="display: inline-block;">
+        <select name="customer">
+            <option value="">Все заказчики</option>
+            <option th:each="c : ${customers}" th:value="${c}" th:text="${c}"
+                    th:selected="${selectedCustomer == c}"></option>
+        </select>
+        <button type="submit">Фильтровать</button>
+    </form>
+
+    <form method="post" action="/reset" style="display: inline-block;">
+        <button type="submit">Показать все</button>
+    </form>
+
+    <form method="post" action="/search" style="display: inline-block;">
+        <input type="text" name="searchText" placeholder="Поиск..." th:value="${searchText}">
+        <button type="submit">Найти</button>
+    </form>
+</div>
+
+<!-- Таблица -->
+<table>
+    <thead>
+    <tr><th>Заказчик</th><th>Город</th><th>Телефон</th><th>Дата</th><th>Сумма</th></tr>
+    </thead>
+    <tbody>
+    <tr th:each="row : ${orders}">
+        <td th:text="${row[3]}"></td>
+        <td th:text="${row[4]}"></td>
+        <td th:text="${row[5]}"></td>
+        <td th:text="${row[2]}"></td>
+        <td th:text="${row[6]}"></td>
+    </tr>
+    <tr th:if="${orders.empty}"><td colspan="5">Нет данных</td></tr>
+    </tbody>
+</table>
+
+<!-- Статистика -->
+<div class="stats">
+    <strong>Всего заказов: <span th:text="${totalOrders}">0</span></strong><br>
+    <strong>Общая сумма: <span th:text="${totalSum}">0</span></strong>
+</div>
+
+</body>
+</html>

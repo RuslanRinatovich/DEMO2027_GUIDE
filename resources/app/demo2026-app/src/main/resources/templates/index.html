@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказы — Управление заказами</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 24px;
+            color: #222;
+        }
+        .container {
+            max-width: 1150px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 24px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+        }
+        h2 {
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #1f2d3d;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+        }
+        .error-banner {
+            background-color: #f8d7da;
+            color: #842029;
+            border: 1px solid #f5c2c7;
+            padding: 12px 16px;
+            border-radius: 6px;
+            margin-bottom: 18px;
+            font-weight: 500;
+        }
+        .controls-panel {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            background-color: #f8f9fa;
+            padding: 16px;
+            border-radius: 6px;
+            border: 1px solid #dee2e6;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+        .control-group {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+        }
+        .control-group strong {
+            margin-right: 4px;
+            color: #333;
+        }
+        .radio-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            background: #fff;
+            padding: 5px 10px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        .radio-label:hover {
+            background-color: #eef2f7;
+        }
+        .divider {
+            width: 1px;
+            height: 28px;
+            background-color: #ced4da;
+        }
+        select, input[type="text"] {
+            padding: 7px 12px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-size: 14px;
+            min-width: 220px;
+        }
+        button {
+            padding: 7px 15px;
+            border: none;
+            border-radius: 4px;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+        .btn-primary {
+            background-color: #0d6efd;
+            color: #fff;
+        }
+        .btn-primary:hover {
+            background-color: #0b5ed7;
+        }
+        .btn-secondary {
+            background-color: #6c757d;
+            color: #fff;
+        }
+        .btn-secondary:hover {
+            background-color: #5c636a;
+        }
+        .btn-success {
+            background-color: #198754;
+            color: #fff;
+        }
+        .btn-success:hover {
+            background-color: #157347;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 18px;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #dee2e6;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #e9ecef;
+            font-weight: 600;
+            color: #212529;
+        }
+        tr:nth-child(even) {
+            background-color: #fcfcfd;
+        }
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+        .empty-row {
+            text-align: center;
+            color: #6c757d;
+            font-style: italic;
+            padding: 20px;
+        }
+        .highlight {
+            background-color: #fff3cd !important;
+            font-weight: 600;
+            color: #664d03;
+        }
+        .stats-bar {
+            display: flex;
+            gap: 30px;
+            background-color: #eef4ff;
+            border: 1px solid #cfe2ff;
+            padding: 12px 18px;
+            border-radius: 6px;
+            font-size: 15px;
+            color: #084298;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Работа с заказами</h2>
+
+    <!-- Вывод сообщения об ошибке, если БД недоступна -->
+    <div th:if="${errorMessage != null}" class="error-banner" th:text="${errorMessage}"></div>
+
+    <!-- Блок 1: Сортировка (срабатывает автоматически при переключении радиокнопок) -->
+    <div class="controls-panel">
+        <form th:action="@{/}" method="get" class="control-group">
+            <!-- Сохраняем текущие фильтр и поиск при переключении сортировки -->
+            <input type="hidden" name="customer" th:if="${selectedCustomer != null}" th:value="${selectedCustomer}">
+            <input type="hidden" name="search" th:if="${searchText != null}" th:value="${searchText}">
+
+            <strong>Сортировать по:</strong>
+            <label class="radio-label">
+                <input type="radio" name="sortField" value="customer_name"
+                       th:checked="${sortField == 'customer_name'}"
+                       onchange="this.form.submit()"> Заказчик
+            </label>
+            <label class="radio-label">
+                <input type="radio" name="sortField" value="city"
+                       th:checked="${sortField == 'city'}"
+                       onchange="this.form.submit()"> Город
+            </label>
+            <label class="radio-label">
+                <input type="radio" name="sortField" value="order_sum"
+                       th:checked="${sortField == 'order_sum'}"
+                       onchange="this.form.submit()"> Сумма
+            </label>
+
+            <div class="divider"></div>
+
+            <label class="radio-label">
+                <input type="radio" name="sortDir" value="asc"
+                       th:checked="${sortDir == 'asc'}"
+                       onchange="this.form.submit()"> По возрастанию
+            </label>
+            <label class="radio-label">
+                <input type="radio" name="sortDir" value="desc"
+                       th:checked="${sortDir == 'desc'}"
+                       onchange="this.form.submit()"> По убыванию
+            </label>
+        </form>
+    </div>
+
+    <!-- Блок 2: Фильтрация по клиенту и Поиск -->
+    <div class="controls-panel" style="justify-content: space-between;">
+        <!-- Фильтр по клиенту -->
+        <div class="control-group">
+            <form th:action="@{/filter}" method="post" class="control-group">
+                <select name="customer">
+                    <option value="">Все заказчики</option>
+                    <option th:each="cust : ${customers}"
+                            th:value="${cust}"
+                            th:text="${cust}"
+                            th:selected="${cust == selectedCustomer}">
+                    </option>
+                </select>
+                <button type="submit" class="btn-primary">Фильтровать</button>
+            </form>
+
+            <form th:action="@{/reset}" method="post">
+                <button type="submit" class="btn-secondary">Показать все</button>
+            </form>
+        </div>
+
+        <!-- Поиск с подсветкой ячеек -->
+        <form th:action="@{/search}" method="post" class="control-group">
+            <input type="text" name="searchText" placeholder="Введите текст для поиска..."
+                   th:value="${searchText}">
+            <button type="submit" class="btn-success">Найти</button>
+        </form>
+    </div>
+
+    <!-- Блок 3: Таблица заказов -->
+    <table>
+        <thead>
+        <tr>
+            <th>Заказчик</th>
+            <th>Город</th>
+            <th>Телефон</th>
+            <th>Дата</th>
+            <th>Сумма</th>
+        </tr>
+        </thead>
+        <tbody>
+        <!-- Если список пуст -->
+        <tr th:if="${#lists.isEmpty(orders)}">
+            <td colspan="5" class="empty-row">Нет данных</td>
+        </tr>
+
+        <!-- Перебор строк результата SQL-запроса:
+             row[2] = order_date, row[3] = customer_name, row[4] = city, row[5] = phone, row[6] = order_sum -->
+        <tr th:each="row : ${orders}">
+            <!-- Заказчик -->
+            <td th:text="${row[3]}"
+                th:classappend="${searchText != null and !searchText.isEmpty() and row[3] != null and #strings.containsIgnoreCase(row[3].toString(), searchText)} ? 'highlight' : ''">
+            </td>
+
+            <!-- Город -->
+            <td th:text="${row[4]}"
+                th:classappend="${searchText != null and !searchText.isEmpty() and row[4] != null and #strings.containsIgnoreCase(row[4].toString(), searchText)} ? 'highlight' : ''">
+            </td>
+
+            <!-- Телефон -->
+            <td th:text="${row[5]}"
+                th:classappend="${searchText != null and !searchText.isEmpty() and row[5] != null and #strings.containsIgnoreCase(row[5].toString(), searchText)} ? 'highlight' : ''">
+            </td>
+
+            <!-- Дата -->
+            <td th:text="${row[2]}"
+                th:classappend="${searchText != null and !searchText.isEmpty() and row[2] != null and #strings.containsIgnoreCase(row[2].toString(), searchText)} ? 'highlight' : ''">
+            </td>
+
+            <!-- Сумма -->
+            <td th:text="${row[6]}"></td>
+        </tr>
+        </tbody>
+    </table>
+
+    <!-- Блок 4: Статистика по текущей выборке -->
+    <div class="stats-bar">
+        <div><strong>Всего заказов: <span th:text="${totalOrders}">0</span></strong></div>
+        <div><strong>Общая сумма: <span th:text="${totalSum}">0</span></strong></div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Заказы</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        h2 { color: #333; }
+        .panel { background: #f0f0f0; padding: 15px; margin-bottom: 20px; }
+        button { background: #0066cc; color: white; border: none; padding: 5px 15px; cursor: pointer; }
+        table { width: 100%; border-collapse: collapse; }
+        th { background: #0066cc; color: white; padding: 8px; border: 1px solid #ccc; }
+        td { padding: 8px; border: 1px solid #ccc; }
+        .stats { margin-top: 20px; padding: 10px; background: #e6f2ff; }
+    </style>
+</head>
+<body>
+
+<h2>Заказы</h2>
+
+<div class="panel">
+    <form method="get" action="/">
+        <strong>Сортировка:</strong>
+        <input type="radio" name="sortField" value="customer_name" onchange="this.form.submit()"> Заказчик
+        <input type="radio" name="sortField" value="city" onchange="this.form.submit()"> Город
+        <input type="radio" name="sortField" value="order_sum" onchange="this.form.submit()"> Сумма
+        <br>
+        <input type="radio" name="sortDir" value="asc" onchange="this.form.submit()"> По возрастанию
+        <input type="radio" name="sortDir" value="desc" onchange="this.form.submit()"> По убыванию
+    </form>
+</div>
+
+<div class="panel">
+    <form method="post" action="/filter" style="display:inline">
+        <select name="customer">
+            <option value="">Все заказчики</option>
+            <option th:each="c : ${customers}" th:value="${c}" th:text="${c}"></option>
+        </select>
+        <button type="submit">Фильтровать</button>
+    </form>
+    <form method="post" action="/reset" style="display:inline">
+        <button type="submit">Показать все</button>
+    </form>
+    <form method="post" action="/search" style="display:inline">
+        <input type="text" name="searchText" placeholder="Поиск...">
+        <button type="submit">Найти</button>
+    </form>
+</div>
+
+<table>
+    <thead>
+    <tr><th>Заказчик</th><th>Город</th><th>Телефон</th><th>Дата</th><th>Сумма</th></tr>
+    </thead>
+    <tbody>
+    <tr th:each="r : ${orders}">
+        <td th:text="${r[3]}"></td>
+        <td th:text="${r[4]}"></td>
+        <td th:text="${r[5]}"></td>
+        <td th:text="${r[2]}"></td>
+        <td th:text="${r[6]}"></td>
+    </tr>
+    </tbody>
+</table>
+
+<div class="stats">
+    <strong>Всего заказов: <span th:text="${totalOrders}">0</span></strong><br>
+    <strong>Общая сумма: <span th:text="${totalSum}">0</span></strong>
+</div>
+
+</body>
+</html>
