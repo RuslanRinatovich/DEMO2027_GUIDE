@@ -134,8 +134,7 @@
 ### Модуль 5. Создание процедуры и триггера
 
 > 📖 **Пошаговый разбор решения:**  
-> - Хранимые функции PostgreSQL → [04_Modul_5_Khranimye_Funktsii.md](./04_Modul_5_Khranimye_Funktsii.md)  
-> - Хранимая процедура ADR и триггеры → [05_Modul_5_Protsedury_i_Triggery.md](./05_Modul_5_Protsedury_i_Triggery.md)
+> - Создание процедуры (функции) и триггера в PostgreSQL →  [03_Modul_5_Protsedury_i_Triggery.md](03_Modul_5_Protsedury_i_Triggery.md)
 
 **Задача:**
 
@@ -160,7 +159,7 @@
 
 ### Модуль 6. Написание запросов к базе данных
 
-> 📖 **Пошаговый разбор решения:** [06_Modul_6_Analiticheskie_Zaprosy.md](./06_Modul_6_Analiticheskie_Zaprosy.md)
+> 📖 **Пошаговый разбор решения:** [04_Modul_6_Analiticheskie_Zaprosy.md](04_Modul_6_Analiticheskie_Zaprosy.md)
 
 **Задача:**  
 1. Создайте архивную таблицу с названием, содержащим префикс месяца (например, `Order_may`)
@@ -175,7 +174,7 @@
 
 ### Модуль 7. Разработка модулей программного обеспечения
 
-> 📖 **Пошаговый разбор решения:** [07_Modul_7_Analiz_Zakazov_SpringBoot.md](./07_Modul_7_Analiz_Zakazov_SpringBoot.md)
+> 📖 **Пошаговый разбор решения:** [05_Modul_7_Analiz_Zakazov_SpringBoot.md](05_Modul_7_Analiz_Zakazov_SpringBoot.md)
 
 **Задача:**  
 Создайте модуль ПО для анализа информации из созданной базы данных.
@@ -205,7 +204,7 @@
 
 ### Модуль 8. Разработка руководства пользователя
 
-> 📖 **Пошаговый разбор решения:** [08_Modul_8_Rukovodstvo_Polzovatelya.md](./08_Modul_8_Rukovodstvo_Polzovatelya.md)
+> 📖 **Пошаговый разбор решения:** [06_Modul_8_Rukovodstvo_Polzovatelya.md](06_Modul_8_Rukovodstvo_Polzovatelya.md)
 
 **Задача:**  
 Разработайте руководство пользователя для разработанного модуля ПО. Опишите последовательность действий для выполнения **всех функций** модуля с использованием **скриншотов**.
@@ -217,8 +216,7 @@
 
 ### Модуль 9 *(Вариативная часть)*. Разработка утилитного программного модуля обработки данных
 
-> 📖 **Пошаговый разбор решения:** [09_Moduli_9_11_Variativnaya_Chast_JUnit.md](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md)
-
+> 📖 **Пошаговый разбор решения:** [07_Moduli_9_11_Variativnaya_Chast_JUnit.md](07_Moduli_9_11_Variativnaya_Chast_JUnit.md)
 **Задача:**  
 Перед импортом пользовательских учётных записей из внешних источников в базу данных выполните их предварительную валидацию и приведение к единому формату. Участник вправе выбрать любой доступный на рабочем месте язык программирования (Python, C#, Java, JavaScript и др.).
 
@@ -246,7 +244,7 @@
 
 ### Модуль 10 *(Вариативная часть)*. Отладка и модульное тестирование программного модуля
 
-> 📖 **Пошаговый разбор решения:** [09_Moduli_9_11_Variativnaya_Chast_JUnit.md](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md)
+> 📖 **Пошаговый разбор решения:** [07_Moduli_9_11_Variativnaya_Chast_JUnit.md](07_Moduli_9_11_Variativnaya_Chast_JUnit.md)
 
 **Задача:**  
 Программный модуль `DataSanitizerUtil`, разработанный в рамках Модуля 9, необходимо проверить на корректность работы с помощью автоматических модульных тестов и средств встроенного отладчика среды разработки (IDE).
@@ -270,7 +268,7 @@
 
 ### Модуль 11 *(Вариативная часть)*. Оформление технической документации по результатам тестирования модуля
 
-> 📖 **Пошаговый разбор решения:** [09_Moduli_9_11_Variativnaya_Chast_JUnit.md](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md)
+> 📖 **Пошаговый разбор решения:** [07_Moduli_9_11_Variativnaya_Chast_JUnit.md](07_Moduli_9_11_Variativnaya_Chast_JUnit.md)
 
 **Задача:**  
 По результатам разработки (Модуль 9), пошаговой отладки и модульного тестирования программного модуля `DataSanitizerUtil` (Модуль 10) необходимо подготовить отчётную документацию в текстовом процессоре с использованием предоставленного шаблона.
@@ -354,17 +352,17 @@
 
 | Модуль | Название модуля | Макс. балл | Файл методички с разбором |
 |:------:|:----------------|:----------:|:--------------------------|
-| **1** | Установка и настройка SQL-сервера | 12 | [01_Moduli_1_3_Administrirovanie_BD.md](./01_Moduli_1_3_Administrirovanie_BD.md) |
-| **2** | Шифрование паролей | 6 | [01_Moduli_1_3_Administrirovanie_BD.md](./01_Moduli_1_3_Administrirovanie_BD.md) |
-| **3** | Резервное копирование и восстановление | 7 | [01_Moduli_1_3_Administrirovanie_BD.md](./01_Moduli_1_3_Administrirovanie_BD.md) |
-| **4** | Проектирование БД на основе ER-диаграммы | 13 | [02_Modul_4_Proektirovanie_BD.md](./02_Modul_4_Proektirovanie_BD.md) |
-| **5** | Создание процедуры и триггера | 6 | [04_Modul_5_Khranimye_Funktsii.md](./04_Modul_5_Khranimye_Funktsii.md)<br>[05_Modul_5_Protsedury_i_Triggery.md](./05_Modul_5_Protsedury_i_Triggery.md) |
-| **6** | Написание запросов к БД | 6 | [06_Modul_6_Analiticheskie_Zaprosy.md](./06_Modul_6_Analiticheskie_Zaprosy.md) |
-| **7** | Разработка модулей ПО | 21 | [07_Modul_7_Analiz_Zakazov_SpringBoot.md](./07_Modul_7_Analiz_Zakazov_SpringBoot.md) |
-| **8** | Разработка руководства пользователя | 4 | [08_Modul_8_Rukovodstvo_Polzovatelya.md](./08_Modul_8_Rukovodstvo_Polzovatelya.md) |
-| **9 *(ВЧ)*** | Разработка утилитного программного модуля обработки данных | 11 | [09_Moduli_9_11_Variativnaya_Chast_JUnit.md](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md) |
-| **10 *(ВЧ)*** | Отладка и модульное тестирование программного модуля | 8 | [09_Moduli_9_11_Variativnaya_Chast_JUnit.md](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md) |
-| **11 *(ВЧ)*** | Оформление технической документации по результатам тестирования модуля | 6 | [09_Moduli_9_11_Variativnaya_Chast_JUnit.md](./09_Moduli_9_11_Variativnaya_Chast_JUnit.md) |
+| **1** | Установка и настройка SQL-сервера | 12 | [01_Moduli_1_3_Administrirovanie_BD.md](01_Moduli_1_3_Administrirovanie_BD.md)|
+| **2** | Шифрование паролей | 6 |  [01_Moduli_1_3_Administrirovanie_BD.md](01_Moduli_1_3_Administrirovanie_BD.md)|
+| **3** | Резервное копирование и восстановление | 7 |  [01_Moduli_1_3_Administrirovanie_BD.md](01_Moduli_1_3_Administrirovanie_BD.md)|
+| **4** | Проектирование БД на основе ER-диаграммы | 13 |  [02_Modul_4_Proektirovanie_BD.md](02_Modul_4_Proektirovanie_BD.md)|
+| **5** | Создание процедуры и триггера | 6 |  [03_Modul_5_Protsedury_i_Triggery.md](03_Modul_5_Protsedury_i_Triggery.md)|
+| **6** | Написание запросов к БД | 6 | [04_Modul_6_Analiticheskie_Zaprosy.md](04_Modul_6_Analiticheskie_Zaprosy.md) |
+| **7** | Разработка модулей ПО | 21 | [05_Modul_7_Analiz_Zakazov_SpringBoot.md](05_Modul_7_Analiz_Zakazov_SpringBoot.md)|
+| **8** | Разработка руководства пользователя | 4 | [06_Modul_8_Rukovodstvo_Polzovatelya.md](06_Modul_8_Rukovodstvo_Polzovatelya.md)|
+| **9 *(ВЧ)*** | Разработка утилитного программного модуля обработки данных | 11 | [07_Moduli_9_11_Variativnaya_Chast_JUnit.md](07_Moduli_9_11_Variativnaya_Chast_JUnit.md)|
+| **10 *(ВЧ)*** | Отладка и модульное тестирование программного модуля | 8 | [07_Moduli_9_11_Variativnaya_Chast_JUnit.md](07_Moduli_9_11_Variativnaya_Chast_JUnit.md) |
+| **11 *(ВЧ)*** | Оформление технической документации по результатам тестирования модуля | 6 | [08_Zachetnoe_Zadanie.md](08_Zachetnoe_Zadanie.md) |
 | **Итого** | | **100** | |
 
 ---
